@@ -78,7 +78,7 @@
                 </div>
                 <br>
                 <br>
-                <form class="row g-5 align-items-center" id="formContact">
+                 <form class="row g-5 align-items-center" id="formContact">
                     <div class="col-md-6">
                         <label for="firstName" class="form-label" id="firstName">First Name</label>
                         <input type="text" class="form-control" placeholder="First name" aria-label="First name"
@@ -98,21 +98,52 @@
                         <input type="tel" class="form-control" placeholder="(###) ###-####" aria-label="Phone Number"
                             pattern="[0-9]{3}[0-9]{3}[0-9]{4}" required></label>
                     </div>
-                    <div class="col-md-5">
-                        <label for="inputPetType" class="form-label" id="petType">Pet Type</label>
-                        <select class="form-select" aria-label="Pet Type" required>
-                            <option selected disabled value="">Select pet type</option>
-                            <option value="cat">Cat</option>
-                            <option value="dog">Dog</option>
-                            <option value="fish">Fish</option>
+                    <div class="col-md">
+                        <label for="timezone" class="form-label">Timezone</label>
+                        <select id="timezone" class="form-select" placeholder="Timezone" aria-label="Timezone" required>
+                            <option selected>...</option>
+                            <option>...</option>
                         </select>
-                    </div>  
-                    <div>
-                         <div class="col">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="petName" class="form-label">Pet Name</label>
+                        <input type="text" class="form-control" id="petName" placeholder="Pet Name"
+                            aria-label="Pet Name" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="petAge" class="form-label">Pet Age</label>
+                        <input type="number" class="form-control" id="petAge" placeholder="..." aria-label="Pet Age"
+                            min="0" max="99" required>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="petType" class="form-label">Pet Type</label>
+                        <select id="petType" class="form-select" placeholder="Pet Type" aria-label="Pet Type" required>
+                            <option selected>...</option>
+                            <option>Cat</option>
+                            <option>Dog</option>
+                            <option>Fish</option>
+                    
+                        </select>
+                    </div>
+                    <div class="col-md-12">
+                        <label for="formComments" class="form-label">What questions do you have for us? </label>
+                        <textarea class="form-control" id="formComments"
+                            placeholder="Questions, comments, concerns, additional information, favorite color, etc."
+                            aria-label="Questions, comments, concerns, additional information, favorite color, etc."></textarea>
+                    </div>
+                    <div class="col">
+                        <button type="reset" class="btn btn-secondary" placeholder="Reset"
+                            aria-label="Reset">RESET</button>
+                    </div>
+                    <div class="col">
                         <button type="submit" class="btn btn-primary" placeholder="Submit"
                             aria-label="Submit">Submit</button>
                     </div>
                 </form>
+            </div>
+        </div>
+    </div>
+                 
     <!-- Footer -->
     <div class="footer custom-footer-bg">
         <br>
